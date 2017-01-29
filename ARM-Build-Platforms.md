@@ -1,4 +1,4 @@
-# Cross Compile Platform
-With Debian 8 (Stretch) gcc comes with an arm cros compiler. With Jessie 
+## Cross Compile Platform
+Debian 8 (Stretch) gcc comes with an arm cross compiler. Debian 7 (Jessie) 
 
-# Native Platform
+## Native Platform
