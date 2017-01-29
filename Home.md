@@ -4,7 +4,7 @@ If you like to contribute porting tails to arm, visit also <https://labs.riseup.
 
 If you like to contribute to tails development in general, visit https://tails.boum.org/contribute/how/code/ and https://tails.boum.org/contribute/build/.
 
-+ + + Under Construction + + +
+# \+ \+ \+ Under Construction \+ \+ \+
 
 * [ARM build platforms](https://github.com/n9iu7pk/Tails2Arm/wiki/ARM-Build-Platforms)
     * Boot Loader
